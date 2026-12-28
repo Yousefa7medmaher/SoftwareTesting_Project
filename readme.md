@@ -1,21 +1,21 @@
-# Ecommerce Project
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="Shop testing project. A small PHP shop, tested from plan to report with Jira, Zephyr and Selenium."/></p>
 
 This is a full-stack Ecommerce application built using PHP (Vanilla) for the backend and HTML, CSS, JavaScript for the frontend. The project includes basic features such as product listings, product search and filtering by category, cart management, and a simple emulated payment process. Additionally, it demonstrates the implementation of automation testing using Selenium with Java.
 
-# Jira Dashboard Screenshot
+## <img src="./.github/assets/icon-overview.svg" width="30" align="top" alt=""/> Jira Dashboard Screenshot
 
 This image shows the current setup of the Jira Dashboard with the added image via the text gadget.
 
 ![Jira Dashboard](./Screenshot%202025-05-16%20232941.png)
 
 
-# Team 
+## <img src="./.github/assets/icon-people.svg" width="30" align="top" alt=""/> Team
 
 - **Yousef Ahmed Maher**
 - **Marwan osmaa**
 - **Fady Milad**
 - **Ziad Turki**
-## Table of Contents
+## <img src="./.github/assets/icon-structure.svg" width="30" align="top" alt=""/> Table of Contents
 
 1. [Project Overview](#project-overview)
 2. [Frontend Features](#frontend-features)
@@ -27,7 +27,9 @@ This image shows the current setup of the Jira Dashboard with the added image vi
 8. [Contributing](#contributing)
 9. [License](#license)
 
-## Project Overview
+<a id="project-overview"></a>
+
+## <img src="./.github/assets/icon-overview.svg" width="30" align="top" alt=""/> Project Overview
 
 This Ecommerce project is designed to be a fully functional online store where users can view products, filter them by category or search terms, add them to a shopping cart, and simulate a payment process. The backend is built using PHP (Vanilla), and the frontend is developed with HTML, CSS, and JavaScript. The project is connected to a SQL database for product and user management.
 
@@ -37,7 +39,9 @@ The goal of this project is to:
 - Build a full-stack Ecommerce website with both frontend and backend.
 - Implement automation testing using Selenium with Java for testing the website.
 
-## Frontend Features
+<a id="frontend-features"></a>
+
+## <img src="./.github/assets/icon-features.svg" width="30" align="top" alt=""/> Frontend Features
 
 The frontend consists of the following pages and features:
 
@@ -60,7 +64,9 @@ The frontend consists of the following pages and features:
 - Simulates a simple payment process (no real payment integration).
 - Displays a confirmation message once payment is "processed."
 
-## Backend Features
+<a id="backend-features"></a>
+
+## <img src="./.github/assets/icon-features.svg" width="30" align="top" alt=""/> Backend Features
 
 The backend is built using PHP (Vanilla) and provides the following API endpoints:
 
@@ -93,7 +99,9 @@ The backend is built using PHP (Vanilla) and provides the following API endpoint
 - `GET /api/orders/getOrders.php`: Fetches all orders for the user.
 - `POST /api/payment/payment.php`: Simulates the payment process.
 
-## Database Schema
+<a id="database-schema"></a>
+
+## <img src="./.github/assets/icon-database.svg" width="30" align="top" alt=""/> Database Schema
 
 The SQL database (`BackEnd\database.sql`) contains tables for the following entities:
 
@@ -106,7 +114,9 @@ The SQL database (`BackEnd\database.sql`) contains tables for the following enti
 - **Reviews**: Allows users to review products.
 - **Payments**: Simulates the payment data.
 
-## Automation Testing
+<a id="automation-testing"></a>
+
+## <img src="./.github/assets/icon-test.svg" width="30" align="top" alt=""/> Automation Testing
 
 The project includes automation testing implemented using Selenium with Java. The test cases cover:
 - User registration and login functionality
@@ -115,7 +125,9 @@ The project includes automation testing implemented using Selenium with Java. Th
 - Checkout process simulation
 - Basic UI element verification
 
-## Installation
+<a id="installation"></a>
+
+## <img src="./.github/assets/icon-install.svg" width="30" align="top" alt=""/> Installation
 
 1. Clone the repository
 2. Import the database schema from `database.sql`
@@ -123,14 +135,18 @@ The project includes automation testing implemented using Selenium with Java. Th
 4. Set up a local PHP server (e.g., XAMPP, WAMP, or MAMP)
 5. For testing: Set up Java environment and configure Selenium
 
-## Usage
+<a id="usage"></a>
+
+## <img src="./.github/assets/icon-usage.svg" width="30" align="top" alt=""/> Usage
 
 1. Access the application through your local server
 2. Register as a new user or use existing credentials
 3. Browse products, add them to cart, and proceed to checkout
 4. For admin features, access the admin panel (if implemented)
 
-## Contributing
+<a id="contributing"></a>
+
+## <img src="./.github/assets/icon-people.svg" width="30" align="top" alt=""/> Contributing
 
 Contributions to this project include:
 - Implementation of test cases for various features
@@ -145,7 +161,9 @@ To contribute:
 4. Push to the branch
 5. Create a Pull Request
 
-## Automation Testing
+<a id="automation-testing"></a>
+
+## <img src="./.github/assets/icon-test.svg" width="30" align="top" alt=""/> Automation Testing
 
 The project includes automation testing implemented using **Selenium with Java**.
 
@@ -164,11 +182,13 @@ This file is responsible for:
   - Simulated checkout flow
 - Closing the browser session after tests complete
 
-> ✅ You must configure the correct path to your `chromedriver` in `Main.java` before running the tests.
+> You must configure the correct path to your `chromedriver` in `Main.java` before running the tests.
 
 The test scenarios are written in Java, and follow a modular structure, allowing easy expansion to add more test cases.
 
 
-## License
+<a id="license"></a>
+
+## <img src="./.github/assets/icon-license.svg" width="30" align="top" alt=""/> License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
